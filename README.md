@@ -32,4 +32,4 @@ I build scalable software and trade the financial markets. I view code as levera
 
 ## ☕ Connect with Me
 Let's talk about market liquidity, high-frequency trading, or next-gen Web Apps.
-*   **TradingView:** [@yourprofile] | **LinkedIn:** [Your Link] | **Twitter:** [@yourhandle]
+*   **TradingView:** [@zahago] | **Discord:** [zahago] 
